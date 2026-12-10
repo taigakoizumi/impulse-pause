@@ -1,0 +1,11 @@
+{
+  "id": "impulse-pause",
+  "name": "Impulse Pause",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.7",
+  "description": "Add unplanned purchases to a cooling-off list with countdown bars, decide calmly after the wait ends, and track total money saved.",
+  "author": "TaigaKoizumi",
+  "authorUrl": "https://github.com/taigakoizumi",
+  "fundingUrl": "https://buymeacoffee.com/taigakoizumi",
+  "isDesktopOnly": false
+}

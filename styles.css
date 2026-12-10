@@ -1,0 +1,879 @@
+/* Impulse Pause — Obsidian theme variable based styles (light/dark, desktop/mobile) */
+
+.impulse-pause-modal {
+  width: min(740px, 94vw);
+  max-width: 94vw;
+}
+
+.impulse-pause-modal .modal-content {
+  padding-top: 8px;
+}
+
+.impulse-pause {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  color: var(--text-normal);
+  font-size: var(--font-ui-medium, 14px);
+}
+
+.impulse-pause button {
+  touch-action: manipulation;
+}
+
+.impulse-pause-btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.impulse-pause-btn-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ── Top Bar ──────────────────────────────────────── */
+
+.impulse-pause-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.impulse-pause-top-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.impulse-pause-date {
+  font-size: 0.94em;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.impulse-pause-top-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.impulse-pause button.impulse-pause-add-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  box-shadow: none;
+  font-size: 0.84em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.impulse-pause button.impulse-pause-add-toggle:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.impulse-pause button.impulse-pause-add-toggle.is-active {
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.impulse-pause button.impulse-pause-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.impulse-pause button.impulse-pause-icon-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+/* ── Hero Summary Strip ───────────────────────────── */
+
+.impulse-pause-hero {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.impulse-pause-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  min-width: 0;
+}
+
+.impulse-pause-kpi.is-saved {
+  background: color-mix(in srgb, var(--color-green, #44cf6e) 9%, var(--background-secondary));
+  border-color: color-mix(in srgb, var(--color-green, #44cf6e) 32%, var(--background-modifier-border));
+}
+
+.impulse-pause-kpi.is-ready.has-items {
+  background: color-mix(in srgb, var(--color-orange, #e9973f) 10%, var(--background-secondary));
+  border-color: color-mix(in srgb, var(--color-orange, #e9973f) 36%, var(--background-modifier-border));
+}
+
+.impulse-pause-kpi-label {
+  font-size: 0.76em;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.impulse-pause-kpi-value {
+  font-size: 1.48em;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--text-normal);
+  font-variant-numeric: tabular-nums;
+  word-break: break-word;
+}
+
+.impulse-pause-kpi.is-saved .impulse-pause-kpi-value {
+  color: var(--color-green, #44cf6e);
+}
+
+.impulse-pause-kpi.is-ready.has-items .impulse-pause-kpi-value {
+  color: var(--color-orange, #e9973f);
+}
+
+.impulse-pause-kpi-sub {
+  font-size: 0.78em;
+  font-weight: 550;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ── Quick Add / Edit Form ────────────────────────── */
+
+.impulse-pause-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.impulse-pause-form-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.impulse-pause-form-title {
+  font-size: 0.86em;
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.impulse-pause-form-row-main {
+  display: grid;
+  grid-template-columns: 2.1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.impulse-pause-form-row-wait {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.impulse-pause-form-row-extra {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 10px;
+}
+
+.impulse-pause-field,
+.impulse-pause-wait-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.impulse-pause-field label,
+.impulse-pause-wait-group label {
+  font-size: 0.78em;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.impulse-pause-field input,
+.impulse-pause-field select,
+.impulse-pause-date-controls input[type='date'] {
+  width: 100%;
+  min-height: 34px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-normal);
+  font-size: 0.9em;
+}
+
+.impulse-pause-price-wrap {
+  display: flex;
+  align-items: center;
+  min-height: 34px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  overflow: hidden;
+}
+
+.impulse-pause-currency-prefix {
+  padding: 0 4px 0 10px;
+  font-size: 0.88em;
+  font-weight: 650;
+  color: var(--text-muted);
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.impulse-pause-price-wrap input.impulse-pause-price-input {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  padding-left: 4px;
+  min-height: 32px;
+  font-variant-numeric: tabular-nums;
+  box-shadow: none;
+}
+
+.impulse-pause-date-controls {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.impulse-pause-date-controls input[type='date'] {
+  width: auto;
+  min-width: 142px;
+}
+
+.impulse-pause button.impulse-pause-preset-btn {
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 7px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.8em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.impulse-pause button.impulse-pause-preset-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.impulse-pause button.impulse-pause-preset-btn.is-active {
+  background: color-mix(in srgb, var(--interactive-accent) 18%, var(--background-primary));
+  border-color: color-mix(in srgb, var(--interactive-accent) 52%, transparent);
+  color: var(--text-normal);
+}
+
+.impulse-pause-form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 2px;
+}
+
+.impulse-pause button.impulse-pause-btn-ghost {
+  height: 34px;
+  padding: 0 12px;
+  border-radius: 8px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-normal);
+  font-size: 0.85em;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.impulse-pause button.impulse-pause-btn-ghost:hover {
+  background: var(--background-modifier-hover);
+}
+
+.impulse-pause button.impulse-pause-btn-submit {
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: none;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  font-size: 0.85em;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.impulse-pause button.impulse-pause-btn-submit:hover {
+  background: var(--interactive-accent-hover);
+}
+
+/* ── Tabs & Category Chips ────────────────────────── */
+
+.impulse-pause-tabs-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.impulse-pause-segment {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border-radius: 8px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.impulse-pause button.impulse-pause-seg-btn {
+  height: auto;
+  min-height: 27px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.82em;
+  font-weight: 550;
+  cursor: pointer;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.impulse-pause button.impulse-pause-seg-btn.is-active {
+  background: var(--background-primary);
+  color: var(--text-normal);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+
+.impulse-pause button.impulse-pause-undo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 7px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.82em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.impulse-pause button.impulse-pause-undo-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.impulse-pause-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 6px;
+  padding-bottom: 1px;
+  max-width: 100%;
+}
+
+.impulse-pause button.impulse-pause-chip {
+  height: 26px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.79em;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.impulse-pause button.impulse-pause-chip:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+.impulse-pause button.impulse-pause-chip.is-active {
+  background: color-mix(in srgb, var(--interactive-accent) 18%, var(--background-primary));
+  border-color: color-mix(in srgb, var(--interactive-accent) 52%, transparent);
+  color: var(--text-normal);
+}
+
+/* ── Item Cards ───────────────────────────────────── */
+
+.impulse-pause-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 54vh;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.impulse-pause-card {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 13px 15px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.impulse-pause-card.is-ready {
+  border-color: color-mix(in srgb, var(--color-orange, #e9973f) 44%, var(--background-modifier-border));
+}
+
+.impulse-pause-card.is-decided {
+  gap: 7px;
+  padding: 11px 14px;
+}
+
+.impulse-pause-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.impulse-pause-card-badges {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 0;
+}
+
+.impulse-pause-cat-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.76em;
+  font-weight: 700;
+  background: color-mix(in srgb, var(--interactive-accent) 16%, transparent);
+  color: var(--text-accent);
+}
+
+.impulse-pause-cat-badge.is-cat-fashion {
+  background: color-mix(in srgb, var(--color-orange, #e9973f) 14%, transparent);
+  color: color-mix(in srgb, var(--color-orange, #e9973f) 88%, var(--text-normal));
+}
+
+.impulse-pause-cat-badge.is-cat-home {
+  background: color-mix(in srgb, var(--color-green, #44cf6e) 14%, transparent);
+  color: color-mix(in srgb, var(--color-green, #44cf6e) 86%, var(--text-normal));
+}
+
+.impulse-pause-cat-badge.is-cat-other {
+  background: var(--background-primary);
+  color: var(--text-muted);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.impulse-pause-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.76em;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.impulse-pause-status-badge.is-ready {
+  color: var(--color-orange, #e9973f);
+  background: color-mix(in srgb, var(--color-orange, #e9973f) 16%, transparent);
+}
+
+.impulse-pause-status-badge.is-cooling {
+  color: var(--text-muted);
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.impulse-pause-meta-text {
+  font-size: 0.77em;
+  font-weight: 500;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.impulse-pause-card-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.impulse-pause-price-tag {
+  font-size: 1.06em;
+  font-weight: 750;
+  letter-spacing: -0.01em;
+  color: var(--text-normal);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.impulse-pause-price-tag.is-muted {
+  font-size: 0.96em;
+  color: var(--text-muted);
+}
+
+.impulse-pause-saved-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.8em;
+  font-weight: 700;
+  color: var(--color-green, #44cf6e);
+  background: color-mix(in srgb, var(--color-green, #44cf6e) 15%, transparent);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.impulse-pause-card-tools {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.impulse-pause button.impulse-pause-mini-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-faint);
+  cursor: pointer;
+}
+
+.impulse-pause button.impulse-pause-mini-icon-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.impulse-pause button.impulse-pause-mini-icon-btn.is-danger:hover {
+  color: var(--color-red, #fb464c);
+}
+
+.impulse-pause-card-body {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.impulse-pause-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.impulse-pause-card-title {
+  font-size: 1.01em;
+  font-weight: 620;
+  line-height: 1.38;
+  color: var(--text-normal);
+  word-break: break-word;
+}
+
+.impulse-pause-card.is-skipped .impulse-pause-card-title {
+  text-decoration: line-through;
+  color: var(--text-muted);
+}
+
+.impulse-pause-card-note {
+  font-size: 0.84em;
+  line-height: 1.42;
+  color: var(--text-muted);
+  word-break: break-word;
+}
+
+.impulse-pause a.impulse-pause-link-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-muted);
+  font-size: 0.77em;
+  font-weight: 550;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.impulse-pause a.impulse-pause-link-chip:hover {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+  text-decoration: none;
+}
+
+/* ── Countdown Progress Bar ───────────────────────── */
+
+.impulse-pause-progress-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.impulse-pause-progress-track {
+  flex: 1;
+  height: 5px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--text-normal) 10%, var(--background-primary));
+  overflow: hidden;
+}
+
+.impulse-pause-progress-fill {
+  height: 100%;
+  width: var(--ip-progress, 0%);
+  border-radius: 999px;
+  background: var(--interactive-accent);
+  transition: width 180ms ease;
+}
+
+.impulse-pause-progress-fill.is-ready {
+  background: var(--color-green, #44cf6e);
+}
+
+.impulse-pause-progress-label {
+  min-width: 58px;
+  text-align: right;
+  font-size: 0.76em;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.impulse-pause-progress-label.is-ready {
+  color: var(--color-green, #44cf6e);
+}
+
+/* ── Card Actions ─────────────────────────────────── */
+
+.impulse-pause-card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 1px;
+}
+
+.impulse-pause button.impulse-pause-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 31px;
+  padding: 0 11px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  box-shadow: none;
+  color: var(--text-normal);
+  font-size: 0.82em;
+  font-weight: 600;
+  cursor: pointer;
+  font-variant-numeric: tabular-nums;
+}
+
+.impulse-pause button.impulse-pause-action-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.impulse-pause button.impulse-pause-action-btn.is-skip {
+  background: color-mix(in srgb, var(--color-green, #44cf6e) 16%, var(--background-primary));
+  border-color: color-mix(in srgb, var(--color-green, #44cf6e) 44%, transparent);
+  color: var(--text-normal);
+}
+
+.impulse-pause button.impulse-pause-action-btn.is-skip:hover {
+  background: color-mix(in srgb, var(--color-green, #44cf6e) 26%, var(--background-primary));
+}
+
+.impulse-pause button.impulse-pause-action-btn.is-bought {
+  color: var(--text-muted);
+}
+
+.impulse-pause button.impulse-pause-action-btn.is-bought:hover {
+  color: var(--text-normal);
+}
+
+.impulse-pause button.impulse-pause-action-btn.is-compact {
+  height: 28px;
+  padding: 0 10px;
+  font-size: 0.79em;
+}
+
+.impulse-pause button.impulse-pause-action-btn.is-danger {
+  color: var(--text-muted);
+}
+
+.impulse-pause button.impulse-pause-action-btn.is-danger:hover {
+  color: var(--color-red, #fb464c);
+  border-color: color-mix(in srgb, var(--color-red, #fb464c) 40%, var(--background-modifier-border));
+}
+
+/* ── Empty State ──────────────────────────────────── */
+
+.impulse-pause-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 28px 18px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px dashed var(--background-modifier-border);
+}
+
+.impulse-pause-empty-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--background-primary);
+  color: var(--text-muted);
+}
+
+.impulse-pause-empty-title {
+  font-size: 0.98em;
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.impulse-pause-empty-desc {
+  max-width: 420px;
+  font-size: 0.85em;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ── Status Bar ───────────────────────────────────── */
+
+.impulse-pause-status-bar {
+  display: none;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.impulse-pause-status-bar.is-visible {
+  display: inline-flex;
+}
+
+.impulse-pause-status-bar.is-ready {
+  color: var(--color-orange, #e9973f);
+  font-weight: 600;
+}
+
+.impulse-pause-sb-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.impulse-pause-sb-icon svg {
+  width: 12px;
+  height: 12px;
+}
+
+/* ── Mobile Responsive ────────────────────────────── */
+
+@media (max-width: 600px) {
+  .impulse-pause-form-row-main,
+  .impulse-pause-form-row-extra {
+    grid-template-columns: 1fr;
+  }
+
+  .impulse-pause-hero {
+    gap: 7px;
+  }
+
+  .impulse-pause-kpi {
+    padding: 10px 10px;
+  }
+
+  .impulse-pause-kpi-value {
+    font-size: 1.24em;
+  }
+
+  .impulse-pause button.impulse-pause-action-btn {
+    min-height: 36px;
+  }
+}
+
+@media (max-width: 420px) {
+  .impulse-pause-hero {
+    grid-template-columns: 1fr;
+  }
+}
